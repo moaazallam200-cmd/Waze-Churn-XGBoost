@@ -25,14 +25,3 @@ A comprehensive business data science notebook predicting **user churn vs. reten
 
 ![Waze Ensemble Comparison](screenshots/02_results_visual.png)
 
-## Repository Structure
-```
-05-waze-churn-xgboost/
-├── waze_user_churn_prediction.ipynb   # Cleaned, staged Colab notebook
-├── README.md
-├── requirements.txt
-├── FREELANCE_DESCRIPTION.md
-└── screenshots/
-    ├── 01_title_card.png
-    └── 02_results_visual.png
-```
